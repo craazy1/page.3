@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg viewBox="0 0 128 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Escudo estilizado do Corinthians">
+  <defs>
+    <linearGradient id="g" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#1a1a1a"/>
+      <stop offset="1" stop-color="#0e0e0e"/>
+    </linearGradient>
+  </defs>
+  <!-- Forma do escudo -->
+  <path d="M64 8 C40 8 22 20 22 40 v32 c0 26 16 46 42 58 26-12 42-32 42-58 V40 C106 20 88 8 64 8z" fill="url(#g)" stroke="#ffffff22" stroke-width="2"/>
+  <!-- Faixa vermelha -->
+  <path d="M20 58 h88 v12 H20z" fill="#C8102E"/>
+  <!-- Círculo central -->
+  <circle cx="64" cy="64" r="20" fill="#fff"/>
+  <circle cx="64" cy="64" r="14" fill="#0a0a0a"/>
+  <!-- Letra C estilizada -->
+  <path d="M74 64a10 10 0 1 1 0-8" fill="none" stroke="#C8102E" stroke-width="6" stroke-linecap="round"/>
+  <!-- Detalhe de âncora simplificada -->
+  <path d="M64 84 v10" stroke="#bfbfbf" stroke-width="3" stroke-linecap="round"/>
+  <path d="M48 100 a16 16 0 0 0 32 0" fill="none" stroke="#bfbfbf" stroke-width="3"/>
+</svg>
